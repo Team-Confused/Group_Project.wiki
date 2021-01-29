@@ -2,8 +2,10 @@
 
 # Team Rolls:
 Tim-git, deployment, UI
+
 Daniel-Build, testing, development
-Nicholas-leader, requirements
+
+Nicholas-leader, requirements, design
 
 # Communication Methods: 
 ### How will the team hold meetings? Discord and Zoom.
