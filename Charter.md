@@ -1,5 +1,6 @@
 # Project Summary
-
+A ToDo manager that allows users to input events, add subtasks, set priorities, due dates, etc, and 
+reschedule, delete, or duplicate a task. 
 # Team Rolls:
 Tim-git, deployment, UI
 
