@@ -1,0 +1,9 @@
+|   | Actions performed by the user |   | Responces from System                                                                                                                                                         |
+|---|-------------------------------|---|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 1 | User starts program           |   |                                                                                                                                                                               |
+|   |                               | 2 | Show Splash Screen (3-5 seconds)                                                                                                                                              |
+|   |                               | 3 | Show Login/Register screen                                                                                                                                                    |
+| 4 | User selects register         |   |                                                                                                                                                                               |
+|   |                               | 5 | Asks for first/last name, email, picture, bio, password                                                                                                                       |
+| 6 | User inputs info              |   |                                                                                                                                                                               |
+|   |                               | 7 | If email is not already used, create_account() with generated  ID number. Inform user and go to login screen. If email has already been used, inform user and reset to step 5 |
