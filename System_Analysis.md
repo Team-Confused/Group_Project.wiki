@@ -1,5 +1,9 @@
 # System Analysis
 
+
+
+![Use Case Diagram](UCDiagram.png "Use Case Diagram.")
+
 |   | password reset, admin side     |   |                                            |
 |---|--------------------------------|---|--------------------------------------------|
 |   | Actions performed by the Admin |   | Responses from the system                  |
