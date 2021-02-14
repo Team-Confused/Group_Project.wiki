@@ -110,7 +110,6 @@
 |   |                               | 5 | Ask for email and password                                                                                                                                                                                         |
 | 6 | Input login data              |   |                                                                                                                                                                                                                    |
 |   |                               | 7 | Check that there is an account for that email. If not, display error and reset to step 5. If yes, check password. If password  is invalid, reset to step 5. If password is  valid, retrieve user_id and load data. ||   | login                         |   |                                                                                                                                                                                                                    |
-|---|-------------------------------|---|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 
 
 |   | register                      |   |                                                                                                                                                                               |   |
