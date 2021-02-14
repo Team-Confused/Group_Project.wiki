@@ -87,19 +87,6 @@
 
 
 
-
-
-
-
-| Sort/filter                         |   |                                                                                   |   |   |
-|-------------------------------------|---|-----------------------------------------------------------------------------------|---|---|
-| Actions from the user               |   | Responces from the system                                                         |   |   |
-| User selects sort and filter button |   |                                                                                   |   |   |
-|                                     | 2 | Program displays filters and sort options                                         |   |   |
-| User selects options                |   |                                                                                   |   |   |
-|                                     | 4 | Return to main screen, displaying only filterd events in the specified sort order |   |   |
-|                                     |   |                                                                                   |   |   |
-
 |   | login                         |   |                                                                                                                                                                                                                    |
 |---|-------------------------------|---|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |   | Actions performed by the user |   | Responces from System                                                                                                                                                                                              |
@@ -173,14 +160,3 @@
 |   |                       | 3 | empty list manager              |   |
 |   |                       | 4 | set user status to "logged out" |   |
 |   |                       | 5 | go to login/register screen     |   |
-
-
-| Sort/filter                         |   |                                                                                   |   |   |
-|-------------------------------------|---|-----------------------------------------------------------------------------------|---|---|
-| Actions from the user               |   | Responces from the system                                                         |   |   |
-| User selects sort and filter button |   |                                                                                   |   |   |
-|                                     | 2 | Program displays filters and sort options                                         |   |   |
-| User selects options                |   |                                                                                   |   |   |
-|                                     | 4 | Return to main screen, displaying only filterd events in the specified sort order |   |   |
-|                                     |   |                                                                                   |   |   |
-
