@@ -160,5 +160,28 @@
 | 22 | Confirm data                                        |    |                                                                                            |   |
 | 23 | Mark as Completed                                   |    |                                                                                            |   |
 |    |                                                     | 24 | save structure into associated list                                                        |   |
-=======
+
+
+
+
+
+
+|   | logout user           |   |                                 |   |
+|---|-----------------------|---|---------------------------------|---|
+|   | actions from the user |   | responses from the system       |   |
+| 1 | Click "logout"        |   |                                 |   |
+|   |                       | 2 | save data of user               |   |
+|   |                       | 3 | empty list manager              |   |
+|   |                       | 4 | set user status to "logged out" |   |
+|   |                       | 5 | go to login/register screen     |   |
+
+
+| Sort/filter                         |   |                                                                                   |   |   |
+|-------------------------------------|---|-----------------------------------------------------------------------------------|---|---|
+| Actions from the user               |   | Responces from the system                                                         |   |   |
+| User selects sort and filter button |   |                                                                                   |   |   |
+|                                     | 2 | Program displays filters and sort options                                         |   |   |
+| User selects options                |   |                                                                                   |   |   |
+|                                     | 4 | Return to main screen, displaying only filterd events in the specified sort order |   |   |
+|                                     |   |                                                                                   |   |   |
 
