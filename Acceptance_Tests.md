@@ -7,6 +7,17 @@
 ## Create task
 
 ## List management
+Given: A list exists 
+And: The user has requested to manage or edit the list
+When: User selects a catagory to manage
+Then: The user inputs the relavent data and the list is updated with the new information
+
+
+Given: A list exists 
+And: The user has requested to manage or edit the list
+But: the user selects multiple catagories
+Then:ask the user to specifiy a single input to manage and return to selection menu
+
 
 ## close program
 Given: The program is running and the user is at the "home" menu
