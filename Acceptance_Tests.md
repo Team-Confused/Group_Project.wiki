@@ -11,6 +11,17 @@
 ## close program
 
 ## logout user
+Given: The current user is logged in
+When: The user logs out or is logged out 
+Then: save data of the user, empty list manager, set user status to ""logged out""
+ go to login/register screen"
+
+Given: The current user is logged in
+And: the user logs out or is logged out
+But: there is a process running for that specific user
+Then: have the process run in the background and continue to log out the user when it is finished: save data of the user, empty list manager, set user status to "logged out" and go to login/register screen
+
+
 
 ## sort
 Given: data is available to be sorted
