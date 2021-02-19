@@ -51,7 +51,7 @@ And: the user selects which sort/filter options to follow
 But: there are one or more data points or elements with the same data value  
 Then: The element that occurs first (in order read) is listed first, and the process continues the program returns to the main screen,  displaying only the filtered events in the specified sort order  
 
-## Admin pasword reset
+## Admin password reset
 Given: A user account and a logged in admin  
 When: The admin resets the password.  
 Then: The user's password is reset to whatever the admin input.  
@@ -61,7 +61,7 @@ When: The admin resets the password.
 But: The password is blank  
 Then: The program asks for a new password.  
 
-## User passwort reset
+## User password reset
 
 Given: A logged in user  
 When: the user resets the password  
