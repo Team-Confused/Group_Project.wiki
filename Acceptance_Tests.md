@@ -16,6 +16,14 @@
 
 ## Admin password reset
 
+## User Login
+
+## Create Task
+
+## Register
+
+\\start
+## Admin pasword reset
 Given: A user account and a logged in admin
 When: The admin resets the password.
 Then: The user's password is reset to whatever the admin input.
@@ -56,3 +64,42 @@ Given: a list of tasks
 When: the user searches for a string
 But: the list is empty
 Then: The system outputs that the list is empty.
+
+## User Login
+
+Given: A login page(username and password)
+When: User attempts to login typing in his/her username or password 
+Then: Then the user is logged in and taken to the homescreen"
+
+Given: A login page(username and password)
+When: User attempts to login typing in his/her username or password
+But: The system informs the user the information used is incorrect
+Then:: The user types in the correct information and is taken to the home screen
+
+## Create Task
+
+Given: A user is creating a task 
+When: The user inputs relevant data for that task.
+Then : The task is created 
+
+Given: A task exits and user assigns label
+When: User assigns a label to a task
+Then: The label is assigned to the task 
+
+Given: A task exists then user adds a sub-task
+When: User assigns a sub-task to a task
+Then: The task has a sub-task
+
+Given: A list and task exist
+When : User assigns a created task to a list
+Then: The task is added to a list
+
+## Register
+Given: A new user tries to start the program	
+When: The new user enters in his/her information                                            "	
+Then: A user account is generated for the new user.	
+	
+Given: A new user tries to start the program	
+When: The new user enters in his/her information	
+But: The system informs user that the inputed data doesn't meet the criteria	
+Then: User re-enters data meeting syste criteria and a user account is generated for the new user.
