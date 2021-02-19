@@ -9,6 +9,15 @@
 ## List management
 
 ## close program
+Given: The program is running and the user is at the "home" menu
+When: User selects "Close Program"
+Then: Logout active users and close the program
+
+
+Given: The program is running and the user is at the "home" menu
+And: the user selects "Close Program"
+But: a process is running (sort/filtering, reading data, etc.)
+Then: inform the user that a process is running,the name of the process, and wait until the process has finished before completing the close program"
 
 ## logout user
 Given: The current user is logged in
