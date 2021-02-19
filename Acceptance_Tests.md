@@ -13,7 +13,11 @@
 ## logout user
 
 ## sort
-
+Given: data is available to be sorted
+And: the user is at window with the sort/filter button available
+When: the user clicks sort/filter
+And: the user selects which sort/filter options to follow
+Then: the program returns to the main screen, displaying only the filtered events in the specified sort order
 ## Admin password reset
 
 ## User Login
