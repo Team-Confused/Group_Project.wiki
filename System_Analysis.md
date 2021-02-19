@@ -4,6 +4,16 @@
 
 ![Use Case Diagram](UCDiagram.png "Use Case Diagram.")
 
+|   | Search use-case               |   |                         |
+|---|-------------------------------|---|-------------------------|
+|   | Actions performed by the user |   | Responces from System   |
+| 1 | Click "Search"                |   |                         |
+|   |                               | 2 | Dsiplay Search Bar      |
+| 3 | Type in name of the item      |   |                         |
+|   |                               | 4 | Display Searched items  |
+| 5 | Select item                   |   |                         |
+|   |                               | 6 | Display selected Item   |
+
 |   | password reset, admin side     |   |                                            |
 |---|--------------------------------|---|--------------------------------------------|
 |   | Actions performed by the Admin |   | Responses from the system                  |
