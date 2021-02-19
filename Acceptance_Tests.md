@@ -1,21 +1,21 @@
-#Acceptance Tests
+# Acceptance Tests
 
-##login
+## login
 
-##Register
+## Register
 
-##Create task
+## Create task
 
-##List management
+## List management
 
-##close program
+## close program
 
-##logout user
+## logout user
 
-##sort
+## sort
 
-##Admin password reset
+## Admin password reset
 
-##User passwort reset
+## User passwort reset
 
 ##Search
