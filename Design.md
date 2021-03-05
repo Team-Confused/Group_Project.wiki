@@ -1,5 +1,9 @@
 # Sequence Diagrams
 
+## User login
+![sequence diagram for user login](user_login.png "User login")
+
+
 ## User password reset
 ![sequence diagram for user password resest](user_reset.png "User reset")
 
