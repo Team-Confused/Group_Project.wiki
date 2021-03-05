@@ -22,7 +22,7 @@
 ![sequence diagram for sort](Sort.png "Sort")
 
 ## Create task
-![sequence diagram for Craete task](create_task.png "create_task")
+![sequence diagram for Craete task](Create_task.png "Create_task")
 
 ## Register
 ![sequenece diagram for Register](Register.png "Register")
