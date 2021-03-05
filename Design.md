@@ -19,11 +19,12 @@
 ![sequence diagram for logout user](logout_user.png "Logout User")
 
 ## Sort
-![sequence diagram for sort](sort.png "sort")
+![sequence diagram for sort](Sort.png "Sort")
 
 ## Create task
-![sequence diagram for Craete task](create task.png "create task")
+![sequence diagram for Craete task](create_task.png "create_task")
 
 ## Register
-![sequenece diagram for Register] (Register.png "Register")
+![sequenece diagram for Register](Register.png "Register")
+
 
