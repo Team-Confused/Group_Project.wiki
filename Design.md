@@ -9,3 +9,13 @@
 ## Search
 ![sequence diagram for search](search.png "search")
 
+## Close Program
+![sequence diagram for Close Program](Close_Program.png "Close Program")
+
+## List Management
+![sequence diagram for List management ](List_Management.png "List Management")
+
+## Logout User
+![sequence diagram for logout user](logout_user.png "Logout User")
+
+
