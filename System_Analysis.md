@@ -6,9 +6,9 @@
 
 |   | Search use-case               |   |                         |
 |---|-------------------------------|---|-------------------------|
-|   | Actions performed by the user |   | Responces from System   |
+|   | Actions performed by the user |   | Responses from System   |
 | 1 | Click "Search"                |   |                         |
-|   |                               | 2 | Dsiplay Search Bar      |
+|   |                               | 2 | Display Search Bar      |
 | 3 | Type in name of the item      |   |                         |
 |   |                               | 4 | Display Searched items  |
 | 5 | Select item                   |   |                         |
@@ -36,14 +36,14 @@
 
 |   | Sort/filter                         |   |                                                                                   |
 |---|-------------------------------------|---|-----------------------------------------------------------------------------------|
-|   | Actions from the user               |   | Responces from the system                                                         |
+|   | Actions from the user               |   | Responses from the system                                                         |
 | 1 | User selects sort and filter button |   |                                                                                   |
 |   |                                     | 2 | Program displays filters and sort options                                         |
 | 3 | User selects options                |   |                                                                                   |
-|   |                                     | 4 | Return to main screen, displaying only filterd events in the specified sort order |
+|   |                                     | 4 | Return to main screen, displaying only filtered events in the specified sort order |
 
 
-|    | List Mangement                                                          |   |    |                                                                 |
+|    | List Management                                                          |   |    |                                                                 |
 |----|-------------------------------------------------------------------------|---|----|-----------------------------------------------------------------|
 |    | Actions performed by the user                                           |   |    | Responses from System                                           |
 |  1 | Click "Manage List"                                                     |   |    |                                                                 |
@@ -99,7 +99,7 @@
 
 |   | login                         |   |                                                                                                                                                                                                                    |
 |---|-------------------------------|---|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|   | Actions performed by the user |   | Responces from System                                                                                                                                                                                              |
+|   | Actions performed by the user |   | Responses from System                                                                                                                                                                                              |
 | 1 | User starts program           |   |                                                                                                                                                                                                                    |
 |   |                               | 2 | Show Splash Screen (3-5 seconds)                                                                                                                                                                                   |
 |   |                               | 3 | Show Login/Register screen                                                                                                                                                                                         |
@@ -111,7 +111,7 @@
 
 |   | register                      |   |                                                                                                                                                                               |   |
 |---|-------------------------------|---|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---|
-|   | Actions performed by the user |   | Responces from System                                                                                                                                                         |   |
+|   | Actions performed by the user |   | Responses from System                                                                                                                                                         |   |
 | 1 | User starts program           |   |                                                                                                                                                                               |   |
 |   |                               | 2 | Show Splash Screen (3-5 seconds)                                                                                                                                              |   |
 |   |                               | 3 | Show Login/Register screen                                                                                                                                                    |   |
@@ -125,7 +125,7 @@
 
 |    | Create Task                                         |    |                                                                                            |   |
 |----|-----------------------------------------------------|----|--------------------------------------------------------------------------------------------|---|
-|    | Actions performed by the user                       |    | Responces from System                                                                      |   |
+|    | Actions performed by the user                       |    | Responses from System                                                                      |   |
 |  1 | Click "Create Task"                                 |    |                                                                                            |   |
 |    |                                                     |  2 | create new task                                                                            |   |
 |    |                                                     |  3 | ask user to enter task name                                                                |   |
@@ -170,3 +170,12 @@
 |   |                       | 3 | empty list manager              |   |
 |   |                       | 4 | set user status to "logged out" |   |
 |   |                       | 5 | go to login/register screen     |   |
+
+
+|   | Task management                 |   |                                                    |
+|---|---------------------------------|---|----------------------------------------------------|
+|   | Actions from the user           |   | Responses from the system                          |
+| 1 | Select task, click Manage Task  |   |                                                    |
+|   |                                 | 2 | Display editable parameters                        |
+| 3 | enter changes, push done button |   |                                                    |
+|   |                                 | 4 | change task settings to whatever has been changed. |
