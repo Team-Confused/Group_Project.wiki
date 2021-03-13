@@ -34,8 +34,10 @@
 
 # UI Design
 
+## User main screen
 ![UI design for user main screen](user_main.png "User main screen")
 
+## Admin main screen
 ![UI design for admin main screen](admin_main.png "Admin main screen")
 
 ![UI design for login and register screens](login_register.png "Login and register screens")
@@ -46,13 +48,13 @@
 
 ![UI design for Sort/Filter screen](Sort_Filter_UI.png "Sort/Filter")
 
-# Task
+## Task
 ![UI design for Task](Task.png "Task")
 
-# Sub-Task
+## Sub-Task
 ![UI design for Sub-Task](Sub-Task.png "Sub-Task")
 
-# Search
+## Search
 ![UI design for Search UI](Search_design.png "Search")
 
 
