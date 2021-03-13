@@ -34,7 +34,8 @@
 
 # UI Design
 
-![UI design for user main screen](user_main.png "User main screen")<!-- .element height="30%" width="30%" -->
+![UI design for user main screen](user_main.png "User main screen")
+<!-- .element height="30%" width="30%" -->
 
 ![UI design for admin main screen](admin_main.png "Admin main screen")
 
