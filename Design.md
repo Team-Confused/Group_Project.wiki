@@ -40,7 +40,7 @@
 
 ![UI design for login and register screens](login_register.png "Login and register screens")
 
-![UI design for List Management screen](List_Management_UI.png "List Management")
+![UI design for List Management screen](List_management_UI.png "List Management")
 
 ![UI design for Password Reset screen](Password_reset_UI.png "Password Reset")
 
