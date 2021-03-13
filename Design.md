@@ -31,6 +31,9 @@
 ## Register
 ![sequenece diagram for Register](Register.png "Register")
 
+#Implementation Class Diagram
+![Implementation class diagram](Class_Diagram.png "implementation class diagram")
+
 
 # UI Design
 
