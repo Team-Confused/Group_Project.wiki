@@ -32,3 +32,12 @@
 ![sequenece diagram for Register](Register.png "Register")
 
 
+# UI Design
+
+![UI design for user main screen](user_main.png "User main screen")
+
+![UI design for admin main screen](admin_main.png "Admin main screen")
+
+![UI design for login and register screens](login_register.png "Login and register screens")
+
+
