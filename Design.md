@@ -46,5 +46,12 @@
 
 ![UI design for Sort/Filter screen](Sort_Filter_UI.png "Sort/Filter")
 
+![UI design for Task](Task.png "Task")
+
+![UI design for Sub-Task](Sub-Task.png "Sub-Task")
+
+![UI design for Search UI](Search UI.png "Search UI")
+
+![UI design for Sort UI](Sort UI.png "Sort UI")
 
 # Design Patterns
