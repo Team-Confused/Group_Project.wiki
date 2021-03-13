@@ -41,4 +41,4 @@
 ![UI design for login and register screens](login_register.png "Login and register screens")
 
 
-#Design Patterns
+Design Patterns
