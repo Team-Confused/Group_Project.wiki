@@ -60,5 +60,3 @@
 ## Search
 ![UI design for Search UI](Search_design.png "Search")
 
-
-# Design Patterns
