@@ -52,7 +52,7 @@
 # Sub-Task
 ![UI design for Sub-Task](Sub-Task.png "Sub-Task")
 
-//Search
+# Search
 ![UI design for Search UI](Search_design.png "Search")
 
 
