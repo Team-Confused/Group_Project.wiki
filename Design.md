@@ -40,5 +40,11 @@
 
 ![UI design for login and register screens](login_register.png "Login and register screens")
 
+![UI design for List Management screen](List_Management_UI.png "List Management")
+
+![UI design for Password Reset screen](Password_reset_UI.png "Password Reset")
+
+![UI design for Sort/Filter screen](Sort_Filter_UI.png "Sort/Filter")
+
 
 # Design Patterns
